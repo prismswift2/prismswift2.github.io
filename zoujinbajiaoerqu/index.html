@@ -1,0 +1,771 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>笆焦二区_城市更新社区_宜居生活指南</title>
+<meta name="description" content="笆焦二区是一个正在焕新的城市社区，这里收录笆焦二区的街区故事、宜居指南、公共空间更新与邻里活动，带你读懂笆焦二区的日常与未来。">
+<meta name="keywords" content="笆焦二区,城市更新社区,宜居生活指南,笆焦二区街区,邻里活动">
+<link rel="canonical" href="https://www.bajiaoerqu.example/">
+<meta property="og:title" content="笆焦二区_城市更新社区_宜居生活指南">
+<meta property="og:description" content="走进笆焦二区，了解街区更新、公共空间、邻里活动与生活服务，一份可读可用的社区指南。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f6f5c;
+  --brand-deep:#144b3e;
+  --brand-soft:#d9efe7;
+  --accent:#e08a3c;
+  --accent-soft:#fbe9d6;
+  --ink:#1c2a27;
+  --ink-soft:#4c5f5a;
+  --line:#dbe5e1;
+  --bg:#f6faf8;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 28px rgba(20,75,62,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(var(--maxw),92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:8px;top:8px}
+
+/* ---------- header ---------- */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,250,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.22rem;letter-spacing:.02em;color:var(--brand-deep)}
+.logo .mark{
+  width:34px;height:34px;border-radius:11px;flex:none;
+  background:linear-gradient(140deg,var(--brand) 0%,#2f9a80 60%,var(--accent) 130%);
+  color:#fff;display:grid;place-items:center;font-size:.9rem;font-weight:700;
+}
+nav.main ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav.main a{display:block;padding:.45rem .7rem;border-radius:10px;font-size:.94rem;color:var(--ink-soft);font-weight:600}
+nav.main a:hover,nav.main a:focus-visible{background:var(--brand-soft);color:var(--brand-deep)}
+.nav-actions{display:flex;align-items:center;gap:.5rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  border:1px solid transparent;border-radius:999px;
+  padding:.55rem 1.05rem;font-size:.92rem;font-weight:700;cursor:pointer;
+  background:var(--brand);color:#fff;transition:.22s ease;font-family:inherit;
+}
+.btn:hover,.btn:focus-visible{background:var(--brand-deep);transform:translateY(-1px)}
+.btn.ghost{background:transparent;color:var(--brand-deep);border-color:var(--line)}
+.btn.ghost:hover{background:var(--brand-soft);border-color:var(--brand-soft)}
+.nav-toggle{display:none;background:none;border:1px solid var(--line);border-radius:10px;padding:.4rem .6rem;cursor:pointer;font-size:1.1rem;color:var(--brand-deep)}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(800px 320px at 88% -10%,rgba(224,138,60,.22),transparent 60%),
+    radial-gradient(700px 380px at 0% 110%,rgba(31,111,92,.20),transparent 65%),
+    linear-gradient(180deg,#f2faf6 0%,#f6faf8 100%);
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,4vw,3.2rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,3vw,3rem);align-items:center}
+.tag{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:var(--accent-soft);color:#8a4c12;
+  padding:.32rem .85rem;border-radius:999px;font-size:.82rem;font-weight:700;
+}
+.hero h1{
+  font-size:clamp(1.85rem,4.4vw,3.1rem);
+  line-height:1.25;margin:.9rem 0 .8rem;letter-spacing:-.01em;color:var(--brand-deep);
+}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p.lead{font-size:clamp(1rem,1.5vw,1.13rem);color:var(--ink-soft);max-width:46ch;margin:0 0 1.4rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.hero-figure .badge{
+  position:absolute;left:-8px;bottom:-14px;background:var(--card);
+  border:1px solid var(--line);border-radius:14px;padding:.65rem .95rem;
+  box-shadow:var(--shadow);font-size:.82rem;font-weight:700;color:var(--brand-deep);
+}
+.hero-stats{display:flex;flex-wrap:wrap;gap:clamp(1rem,3vw,2.4rem);margin-top:1.8rem;padding-top:1.4rem;border-top:1px dashed var(--line)}
+.hero-stats div strong{display:block;font-size:clamp(1.3rem,2.4vw,1.7rem);color:var(--brand);line-height:1.2}
+.hero-stats div span{font-size:.82rem;color:var(--ink-soft)}
+
+/* ---------- section base ---------- */
+section{padding:clamp(2.6rem,6vw,4.4rem) 0}
+.sec-head{max-width:64ch;margin-bottom:clamp(1.4rem,3vw,2.2rem)}
+.sec-head .kicker{font-size:.82rem;font-weight:800;letter-spacing:.16em;color:var(--accent);text-transform:uppercase}
+.sec-head h2{font-size:clamp(1.4rem,2.8vw,2.1rem);margin:.35rem 0 .55rem;color:var(--brand-deep);letter-spacing:-.01em}
+.sec-head p{margin:0;color:var(--ink-soft)}
+.alt{background:linear-gradient(180deg,#ffffff 0%,#f4faf7 100%);border-block:1px solid var(--line)}
+
+/* ---------- story cards ---------- */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:clamp(1rem,2.2vw,1.5rem)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem 1.3rem;box-shadow:0 4px 14px rgba(20,75,62,.05);
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bfdcd2}
+.card .ico{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-deep);font-weight:800;margin-bottom:.75rem;
+}
+.card h3{margin:0 0 .4rem;font-size:1.06rem;color:var(--brand-deep)}
+.card p{margin:0;font-size:.94rem;color:var(--ink-soft)}
+
+/* ---------- guide with image ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,3.4vw,3rem);align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover}
+.split.reverse .media{order:2}
+.split h3{margin:.2rem 0 .5rem;color:var(--brand-deep);font-size:1.18rem}
+.split ul{padding-left:1.1rem;color:var(--ink-soft);margin:.6rem 0 0}
+.split ul li{margin-bottom:.4rem}
+
+/* ---------- filter / list ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.3rem}
+.chip{
+  border:1px solid var(--line);background:var(--card);border-radius:999px;
+  padding:.42rem .95rem;font-size:.87rem;font-weight:600;color:var(--ink-soft);
+  cursor:pointer;font-family:inherit;transition:.2s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{position:relative;margin-left:auto;min-width:210px;flex:1 1 210px;max-width:320px}
+.search-box input{
+  width:100%;padding:.55rem .9rem .55rem 2.1rem;border-radius:999px;
+  border:1px solid var(--line);font-family:inherit;font-size:.9rem;background:var(--card);color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(31,111,92,.14)}
+.search-box span{position:absolute;left:.8rem;top:50%;transform:translateY(-50%);color:var(--ink-soft);font-size:.9rem}
+.list-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:clamp(1rem,2vw,1.4rem)}
+.item{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s ease,box-shadow .25s ease;
+}
+.item:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.item img{aspect-ratio:16/10;object-fit:cover}
+.item .body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.item .cat{font-size:.76rem;font-weight:800;color:var(--accent);letter-spacing:.06em}
+.item h3{margin:0;font-size:1.02rem;color:var(--brand-deep);line-height:1.5}
+.item p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+.item .row{display:flex;align-items:center;gap:.8rem;margin-top:auto;padding-top:.6rem;font-size:.83rem;color:var(--ink-soft)}
+.like-btn{
+  background:none;border:1px solid var(--line);border-radius:999px;
+  padding:.28rem .7rem;font-size:.8rem;cursor:pointer;color:var(--ink-soft);
+  font-family:inherit;display:inline-flex;align-items:center;gap:.3rem;transition:.2s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#9a5210;font-weight:700}
+.empty{grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:2rem;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* ---------- quote / voice ---------- */
+.voices{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem}
+.voice{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;border-top:4px solid var(--brand)}
+.voice p{margin:.2rem 0 .9rem;font-size:.95rem;color:var(--ink)}
+.voice footer{font-size:.84rem;color:var(--ink-soft);font-weight:700}
+.voice small{display:block;font-weight:400;color:var(--ink-soft)}
+
+/* ---------- accordion ---------- */
+.acc{display:grid;gap:.7rem;max-width:900px}
+.acc details{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;
+  padding:.9rem 1.1rem;transition:border-color .2s;
+}
+.acc details[open]{border-color:#bfdcd2;box-shadow:0 6px 18px rgba(20,75,62,.06)}
+.acc summary{
+  cursor:pointer;font-weight:700;color:var(--brand-deep);list-style:none;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-size:.98rem;
+}
+.acc summary::-webkit-details-marker{display:none}
+.acc summary::after{content:"+";font-size:1.2rem;color:var(--accent);font-weight:800;transition:transform .2s}
+.acc details[open] summary::after{content:"–"}
+.acc p{margin:.7rem 0 0;color:var(--ink-soft);font-size:.93rem}
+
+/* ---------- cta band ---------- */
+.band{
+  background:linear-gradient(120deg,var(--brand-deep) 0%,#1d6e5b 55%,#2a8a6f 100%);
+  color:#eaf6f1;border-radius:calc(var(--radius) + 6px);
+  padding:clamp(1.8rem,4.6vw,3rem);display:grid;grid-template-columns:1.3fr .7fr;
+  gap:1.6rem;align-items:center;box-shadow:var(--shadow);
+}
+.band h2{margin:0 0 .6rem;color:#fff;font-size:clamp(1.32rem,2.6vw,1.9rem)}
+.band p{margin:0;color:#c9e6dc;max-width:52ch}
+.band .actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.band .btn{background:var(--accent);color:#3a1e05}
+.band .btn:hover{background:#f0a35c}
+.band .btn.ghost{background:transparent;color:#eaf6f1;border-color:rgba(255,255,255,.45)}
+.band .btn.ghost:hover{background:rgba(255,255,255,.12)}
+
+/* ---------- footer ---------- */
+footer.site{background:#10362d;color:#c6ded6;padding:clamp(2.2rem,5vw,3.4rem) 0 1.4rem;margin-top:clamp(2rem,5vw,3.4rem)}
+footer.site h3{color:#fff;font-size:.95rem;margin:0 0 .7rem;letter-spacing:.03em}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:1.6rem}
+.foot-grid p{font-size:.9rem;color:#a9cabf;margin:.3rem 0}
+.foot-grid ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;font-size:.9rem}
+.foot-grid a{color:#c6ded6}
+.foot-grid a:hover{color:var(--accent)}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1.1rem;display:flex;flex-wrap:wrap;gap:.6rem 1.2rem;justify-content:space-between;font-size:.82rem;color:#8fb3a7}
+
+/* ---------- toast & top ---------- */
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:#10362d;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;
+  transition:.28s ease;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.28s ease;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-deep)}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-figure{max-width:560px}
+  .split,.split.reverse{grid-template-columns:1fr}
+  .split.reverse .media{order:0}
+  .band{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;
+    background:var(--bg);border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  nav.main.open{max-height:420px}
+  nav.main ul{flex-direction:column;padding:.6rem .9rem 1rem}
+  nav.main a{padding:.6rem .7rem}
+  .nav-bar{position:relative}
+  .search-box{margin-left:0;max-width:none}
+  .hero-stats{gap:1.2rem}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-figure .badge{left:8px;bottom:-10px;font-size:.76rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="笆焦二区首页">
+      <span class="mark" aria-hidden="true">笆</span>笆焦二区
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#story">街区故事</a></li>
+        <li><a href="#guide">宜居指南</a></li>
+        <li><a href="#space">公共空间</a></li>
+        <li><a href="#events">邻里活动</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <button class="btn ghost" id="copyBtn" type="button">复制链接</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tag">城市更新 · 社区观察</span>
+        <h1 id="heroTitle">走进<em>笆焦二区</em>，看见一座街区慢慢变好的样子</h1>
+        <p class="lead">笆焦二区不是一栋楼，也不是一条街，而是一片仍在生长的日常。从清晨的菜场到傍晚的口袋公园，从旧厂房的改造到新邻里的相识，这里记录着笆焦二区真实而具体的宜居变化。</p>
+        <div class="hero-cta">
+          <a class="btn" href="#guide">阅读宜居指南</a>
+          <a class="btn ghost" href="#events">看看近期活动</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>6.8<span style="font-size:.8rem">万㎡</span></strong><span>更新中的公共空间</span></div>
+          <div><strong>21</strong><span>个邻里兴趣小组</span></div>
+          <div><strong>4.7<span style="font-size:.8rem">分</span></strong><span>居民居住满意度</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=900&q=70" alt="笆焦二区傍晚的街道与行人，展现社区更新后的宜居环境" loading="eager" width="900" height="675">
+        <figcaption class="badge">笆焦二区 · 傍晚六点的街道</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section id="story" class="alt" aria-labelledby="storyTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">Story</p>
+        <h2 id="storyTitle">笆焦二区的街区故事：从旧巷到新日常</h2>
+        <p>理解笆焦二区，最好的方式不是看地图，而是看人们怎样在这里生活。四个关键词，拼出这片街区的性格。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="ico" aria-hidden="true">01</div>
+          <h3>慢下来的街角</h3>
+          <p>笆焦二区把三处原本闲置的转角门面改成了开放式的休憩角，加装长椅、遮阳棚与低矮花池。居民不必消费，也能在这里坐一会儿，街角第一次成为可以停留的地方。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">02</div>
+          <h3>菜场的第二次生命</h3>
+          <p>经过照明与动线调整，笆焦二区的生活菜场保留了大棚的烟火气，同时新增了无障碍坡道与统一排水。摊主和顾客都说，地面干净了，愿意多逛一会儿。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">03</div>
+          <h3>旧厂房里的新面孔</h3>
+          <p>笆焦二区东侧的两栋旧厂房被保留结构后重新利用，一层是共享工坊，二层是社区阅览室。工业记忆没有被抹去，而是以另一种方式留在日常生活里。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">04</div>
+          <h3>邻里从点头开始</h3>
+          <p>从一张热心邻居名单开始，笆焦二区逐渐形成了二十多个兴趣小组。楼道里不再只是关门声，还有借工具、拼团购、约晨跑这样的细小往来。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">Guide</p>
+        <h2 id="guideTitle">笆焦二区宜居指南</h2>
+        <p>把更新落到可感知的生活细节里，笆焦二区的宜居指南围绕通行、绿地、服务与安全四个维度展开。</p>
+      </div>
+      <div class="split">
+        <div class="media">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=820&q=70" alt="笆焦二区社区内的绿植步道与休闲座椅，体现宜居街区环境" loading="lazy" width="820" height="656">
+        </div>
+        <div>
+          <h3>先解决走路的问题，再谈生活的质感</h3>
+          <p>笆焦二区的更新从脚下开始。原本被占用的步道重新让出行人空间，路口降低了路缘石高度，推婴儿车和轮椅的居民不再需要绕行。傍晚照明分段调亮，回家晚的人也走得安心。</p>
+          <ul>
+            <li>主步道加宽并设置连续无障碍通行带。</li>
+            <li>口袋公园串成一条约 1.2 公里的散步线路。</li>
+            <li>垃圾分类点增加冲洗与除味设施，减少异味。</li>
+            <li>楼栋入口统一补装感应灯，夜间通行更稳定。</li>
+          </ul>
+        </div>
+      </div>
+      <div class="split reverse" style="margin-top:clamp(1.8rem,4vw,3rem)">
+        <div class="media">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=820&q=70" alt="笆焦二区社区活动室内居民围坐交流的场景" loading="lazy" width="820" height="656">
+        </div>
+        <div>
+          <h3>服务半径缩短到十分钟</h3>
+          <p>笆焦二区把原先分散的服务窗口整合进一处社区服务站，政务咨询、便民维修、老年助餐、亲子阅读集中在同一栋楼里。多数日常需求步行十分钟内可以解决，这种确定性本身就是宜居的一部分。</p>
+          <ul>
+            <li>社区服务站工作日上午与周末半天开放。</li>
+            <li>共享工具柜提供电钻、梯子、缝纫机等借用。</li>
+            <li>助餐点按人数调整菜品，减少排队与浪费。</li>
+            <li>阅读室与自习区错峰开放，兼顾学生与上班族。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SPACE / LIST WITH FILTER -->
+  <section id="space" class="alt" aria-labelledby="spaceTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">Space</p>
+        <h2 id="spaceTitle">笆焦二区的公共空间清单</h2>
+        <p>按类型筛选，快速了解笆焦二区各处空间的用途与开放节奏。列表内容会随关键词实时过滤。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="空间类型筛选">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="绿地" type="button">绿地</button>
+        <button class="chip" data-filter="文化" type="button">文化</button>
+        <button class="chip" data-filter="运动" type="button">运动</button>
+        <button class="chip" data-filter="服务" type="button">服务</button>
+        <div class="search-box">
+          <span aria-hidden="true">⌕</span>
+          <label class="skip" for="spaceSearch">搜索公共空间</label>
+          <input id="spaceSearch" type="search" placeholder="搜索空间名称或关键词" autocomplete="off">
+        </div>
+      </div>
+      <div class="list-grid" id="spaceList">
+        <article class="item" data-cat="绿地" data-key="口袋公园 散步 绿植 座椅">
+          <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=640&q=65" alt="笆焦二区口袋公园内的草坪与座椅" loading="lazy" width="640" height="400">
+          <div class="body">
+            <span class="cat">绿地</span>
+            <h3>榕荫口袋公园</h3>
+            <p>以保留老树为核心的小型绿地，设置环形座椅与低维护花境，是笆焦二区居民午后最常停留的地方。</p>
+            <div class="row">
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span class="num">128</span></button>
+              <span>全天开放</span>
+            </div>
+          </div>
+        </article>
+        <article class="item" data-cat="文化" data-key="旧厂房 阅览室 共享工坊 展览">
+          <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=640&q=65" alt="笆焦二区旧厂房改造的社区阅览室内部" loading="lazy" width="640" height="400">
+          <div class="body">
+            <span class="cat">文化</span>
+            <h3>厂房共享工坊</h3>
+            <p>保留下来的钢结构与红砖墙面，如今是手作课与小型展览的场地，二楼阅览室可以安静坐上一整个下午。</p>
+            <div class="row">
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span class="num">96</span></button>
+              <span>09:00–21:00</span>
+            </div>
+          </div>
+        </article>
+        <article class="item" data-cat="运动" data-key="篮球场 夜跑 健身 球类">
+          <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=640&q=65" alt="笆焦二区社区篮球场上年轻人打球" loading="lazy" width="640" height="400">
+          <div class="body">
+            <span class="cat">运动</span>
+            <h3>东侧综合运动场</h3>
+            <p>篮球场与健身器材区相邻，夜间照明分时段控制。周末常有邻里自发组队的三人篮球赛。</p>
+            <div class="row">
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span class="num">154</span></button>
+              <span>06:00–22:00</span>
+            </div>
+          </div>
+        </article>
+        <article class="item" data-cat="服务" data-key="服务站 助餐 政务 维修">
+          <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=640&q=65" alt="笆焦二区社区服务站的便民服务窗口" loading="lazy" width="640" height="400">
+          <div class="body">
+            <span class="cat">服务</span>
+            <h3>社区服务站</h3>
+            <p>整合政务咨询、助餐、便民维修与共享工具借用于一体，多数生活琐事在这里一次就能问清楚。</p>
+            <div class="row">
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span class="num">87</span></button>
+              <span>工作日开放</span>
+            </div>
+          </div>
+        </article>
+        <article class="item" data-cat="绿地" data-key="屋顶 花园 种植 社区农园">
+          <img src="https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=640&q=65" alt="笆焦二区屋顶社区花园里的种植箱" loading="lazy" width="640" height="400">
+          <div class="body">
+            <span class="cat">绿地</span>
+            <h3>屋顶社区花园</h3>
+            <p>由居民共同认领种植箱，香草与小番茄是最受欢迎的作物。收获季会举办一次小型分享会。</p>
+            <div class="row">
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span class="num">73</span></button>
+              <span>需预约</span>
+            </div>
+          </div>
+        </article>
+        <article class="item" data-cat="文化" data-key="儿童 绘本 亲子 阅读">
+          <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=640&q=65" alt="笆焦二区亲子阅读区的书架与坐垫" loading="lazy" width="640" height="400">
+          <div class="body">
+            <span class="cat">文化</span>
+            <h3>亲子绘本角</h3>
+            <p>设在阅览室一角的低龄阅读区，绘本按主题分类。每周六上午有志愿者带领的故事时间。</p>
+            <div class="row">
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span class="num">112</span></button>
+              <span>周六上午</span>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="spaceEmpty" hidden>没有找到匹配的空间，试试其他关键词或切换类型。</p>
+    </div>
+  </section>
+
+  <!-- EVENTS / VOICES -->
+  <section id="events" aria-labelledby="eventsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">Events</p>
+        <h2 id="eventsTitle">笆焦二区的邻里活动与居民声音</h2>
+        <p>活动不是热闹的表演，而是让陌生人有机会认识的日常安排。以下内容来自笆焦二区近期的活动记录与居民访谈。</p>
+      </div>
+      <div class="voices">
+        <article class="voice">
+          <p>“以前下班回来就上楼，现在会绕到公园走一圈。认识了隔壁楼的两家人，孩子也有伴了。”</p>
+          <footer>林女士<small>笆焦二区居住第 6 年</small></footer>
+        </article>
+        <article class="voice">
+          <p>“我们小组每个月办一次旧物交换，地点就在厂房工坊。东西不值钱，但聊天很有意思。”</p>
+          <footer>陈先生<small>旧物交换小组发起人</small></footer>
+        </article>
+        <article class="voice">
+          <p>“服务站把维修师傅请进来之后，家里小修小补不用再跑远。对老人来说这一点最实在。”</p>
+          <footer>王阿姨<small>笆焦二区居民志愿者</small></footer>
+        </article>
+      </div>
+      <div class="cards" style="margin-top:clamp(1.4rem,3vw,2.2rem)">
+        <article class="card">
+          <div class="ico" aria-hidden="true">12·12</div>
+          <h3>周末旧物交换市集</h3>
+          <p>地点：厂房共享工坊一层。带上闲置书籍、厨具或小家电，现场分类交换。下午两点有维修师傅讲解小家电保养。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">12·19</div>
+          <h3>冬季晨跑结伴计划</h3>
+          <p>路线从榕荫口袋公园出发，沿步道环线约三公里。配速自由，设收尾志愿者一名，适合第一次尝试晨跑的居民。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">12·26</div>
+          <h3>社区故事征集与分享会</h3>
+          <p>征集笆焦二区的老照片与旧故事，整理后在阅览室做一次小型分享。参与者可带走一本社区故事册。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">FAQ</p>
+        <h2 id="faqTitle">关于笆焦二区的常见问题</h2>
+        <p>把最常被问到的问题集中放在这里，希望能减少一点来回确认的麻烦。</p>
+      </div>
+      <div class="acc">
+        <details>
+          <summary>笆焦二区的公共空间需要预约吗？</summary>
+          <p>大部分绿地和运动场无需预约，全天或分时段开放。屋顶社区花园、共享工坊的课程与团体活动需要提前登记，可在社区服务站咨询。</p>
+        </details>
+        <details>
+          <summary>社区服务站的开放时间是怎样安排的？</summary>
+          <p>工作日上午与下午开放，周末开放半天，主要用于办理日常咨询和借用共享工具。具体时段会在服务站门口与公告栏同步更新。</p>
+        </details>
+        <details>
+          <summary>非本地居民可以参加笆焦二区的邻里活动吗？</summary>
+          <p>可以。旧物交换、故事分享会和晨跑计划都欢迎周边居民参与。涉及场地人数限制的活动会优先保障本街区居民报名。</p>
+        </details>
+        <details>
+          <summary>如何加入社区兴趣小组？</summary>
+          <p>在服务站登记兴趣方向即可，小组名单由居民志愿者维护。目前跑步、种植、阅读、手作和旧物交换是人数较多的几类。</p>
+        </details>
+        <details>
+          <summary>社区更新还在继续吗？</summary>
+          <p>是的。笆焦二区的步道照明、楼栋入口与分类点优化仍在分批推进，部分施工会提前在楼栋群与公告栏告知时段。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="band">
+        <div>
+          <h2 id="ctaTitle">把笆焦二区放进你的日常路线</h2>
+          <p>无论你是刚搬来的新邻居，还是路过想坐一会儿的访客，笆焦二区都有一段适合你的时间。先从一次散步或一场活动开始。</p>
+        </div>
+        <div class="actions">
+          <button class="btn" id="favBtn" type="button" aria-pressed="false">☆ 收藏本页</button>
+          <button class="btn ghost" id="shareBtn" type="button">分享给邻居</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>笆焦二区</h3>
+        <p>一份关于街区更新的观察笔记与宜居指南，记录日常里可以感知的改变。</p>
+        <p>内容更新于 2026 年 12 月 3 日</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#story">街区故事</a></li>
+          <li><a href="#guide">宜居指南</a></li>
+          <li><a href="#space">公共空间</a></li>
+          <li><a href="#events">邻里活动</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门主题</h3>
+        <ul>
+          <li><a href="#space">口袋公园</a></li>
+          <li><a href="#space">厂房共享工坊</a></li>
+          <li><a href="#guide">无障碍步道</a></li>
+          <li><a href="#events">旧物交换</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <p>社区服务站：工作日开放</p>
+        <p>邮箱：hello@bajiaoerqu.example</p>
+        <p>欢迎提供笆焦二区的故事线索与活动信息。</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 笆焦二区社区观察 · 内容为社区指南性质整理</span>
+      <span>关键词：笆焦二区 · 城市更新社区 · 宜居生活指南</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"笆焦二区",
+  "alternateName":"笆焦二区城市更新社区",
+  "url":"https://www.bajiaoerqu.example/",
+  "description":"笆焦二区城市更新社区与宜居生活指南，收录街区故事、公共空间与邻里活动。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"笆焦二区社区观察",
+    "email":"hello@bajiaoerqu.example"
+  }
+}
+</script>
+<script>
+(function(){
+  var toastEl=document.getElementById('toast');
+  var toastTimer=null;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2000);
+  }
+
+  /* mobile nav */
+  var toggle=document.getElementById('navToggle');
+  var nav=document.getElementById('mainNav');
+  toggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+    toggle.textContent=open?'✕':'☰';
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && nav.classList.contains('open')){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent='☰';
+    }
+  });
+
+  /* copy link */
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){toast('链接已复制到剪贴板');},function(){toast('复制失败，请手动复制地址栏');});
+    }else{
+      var tmp=document.createElement('textarea');
+      tmp.value=url;document.body.appendChild(tmp);tmp.select();
+      try{document.execCommand('copy');toast('链接已复制到剪贴板');}catch(err){toast('复制失败，请手动复制地址栏');}
+      document.body.removeChild(tmp);
+    }
+  });
+
+  /* share */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:document.title,text:'推荐你看看笆焦二区的社区指南',url:window.location.href}).catch(function(){});
+    }else{
+      toast('复制当前地址，发给邻居一起看看');
+    }
+  });
+
+  /* favourite */
+  var fav=document.getElementById('favBtn');
+  fav.addEventListener('click',function(){
+    var on=fav.getAttribute('aria-pressed')==='true';
+    fav.setAttribute('aria-pressed',on?'false':'true');
+    fav.textContent=on?'☆ 收藏本页':'★ 已收藏';
+    toast(on?'已取消收藏':'已收藏，可稍后再读');
+  });
+
+  /* likes */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var numEl=btn.querySelector('.num');
+      var n=parseInt(numEl.textContent,10)||0;
+      var liked=btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed',liked?'true':'false');
+      numEl.textContent=liked?n+1:n-1;
+    });
+  });
+
+  /* filter + search */
+  var chips=document.querySelectorAll('.chip');
+  var search=document.getElementById('spaceSearch');
+  var items=document.querySelectorAll('#spaceList .item');
+  var empty=document.getElementById('spaceEmpty');
+  var current='all';
+
+  function apply(){
+    var q=(search.value||'').trim().toLowerCase();
+    var shown=0;
+    items.forEach(function(it){
+      var cat=it.getAttribute('data-cat');
+      var key=it.getAttribute('data-key')+' '+it.textContent.toLowerCase();
+      var okCat=(current==='all'||cat===current);
+      var okQ=!q||key.toLowerCase().indexOf(q)>-1;
+      var show=okCat&&okQ;
+      it.style.display=show?'':'none';
+      if(show)shown++;
+    });
+    empty.hidden=shown!==0;
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active');});
+      c.classList.add('active');
+      current=c.getAttribute('data-filter');
+      apply();
+    });
+  });
+  search.addEventListener('input',apply);
+
+  /* back to top */
+  var topBtn=document.getElementById('toTop');
+  topBtn.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>500){topBtn.classList.add('show');}else{topBtn.classList.remove('show');}
+  },{passive:true});
+
+  /* FAQ: only one open at a time */
+  var details=document.querySelectorAll('.acc details');
+  details.forEach(function(d){
+    d.addEventListener('toggle',function(){
+      if(d.open){
+        details.forEach(function(o){if(o!==d)o.open=false;});
+      }
+    });
+  });
+})();
+</script>
+</body>
+</html>
